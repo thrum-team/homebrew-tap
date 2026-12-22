@@ -2,25 +2,25 @@
 cask "thrum" do
   auto_updates true
 
-  version "1.3.1"
+  version "1.3.2"
 
   on_macos do
     on_arm do
-      sha256 "5db7b29cf4b254e4f21dd7ae0337f381711c74b382018430aa953b2c25d1571c"
+      sha256 "5b52286092078f5790a9d03e06f5f696bd70d520bc37b4400414faa76247a0f0"
       url "https://github.com/thrum-team/thrum-pro/releases/download/v#{version}/thrum_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "7379e8d0547283165e8438f77068e2ab8dc5421f46d9f96e8e43347883a27425"
+      sha256 "b482ca2647330c186a80b9d5cd8796490f717fe1ecb451e508d2fb366b97e8d5"
       url "https://github.com/thrum-team/thrum-pro/releases/download/v#{version}/thrum_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "35927894f1eb565c5d9f8f449f763ec5d1731169763de630c8e74ba826629766"
+      sha256 "0676015b19aaf671cf9da7c6ffe588020161f40a0d7eac631091f1e8c680cc88"
       url "https://github.com/thrum-team/thrum-pro/releases/download/v#{version}/thrum_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "86057cf10a25ea6176f3d0061c10a777ff1279cb37790423ee9a4f6139fc0088"
+      sha256 "f6f631b1d754da1bc411c8ac5b838dfdb890ccc5c35502ecbe9d1bbaaebbdacf"
       url "https://github.com/thrum-team/thrum-pro/releases/download/v#{version}/thrum_#{version}_linux_amd64.tar.gz"
     end
   end
